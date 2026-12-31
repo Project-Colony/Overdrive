@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Project-Colony/Project-Colony-Resources/main/generated/colony.schema.json",
+  "name": "Overdrive",
+  "category": "multimedia",
+  "icon": "public/icons/icon.png",
+  "platforms": ["linux", "windows"],
+  "releaseFiles": {
+    "linux": { "tag": "latest", "filePattern": "*.Linux.AppImage" },
+    "windows": { "tag": "latest", "filePattern": "*.Windows.Portable.exe" }
+  }
+}
